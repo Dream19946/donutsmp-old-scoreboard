@@ -2,7 +2,7 @@
 
 A client-side Fabric mod for Minecraft 1.21.11 that brings back the old DonutSMP sidebar scoreboard.
 
-![All regions](modrinth/gallery/all-regions.png)
+![All regions](images/all-regions.png)
 
 Download: [Modrinth](https://modrinth.com/mod/donutsmp-old-scoreboard)
 
