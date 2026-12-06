@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "donutoldboard",
+  "version": "${version}",
+  "name": "DonutSMP Old Scoreboard",
+  "description": "Brings back the old DonutSMP sidebar scoreboard: Money, Shards, Kills, Deaths, Keyall, Playtime, Team, your current region and real ping.",
+  "authors": ["Dream"],
+  "license": "MIT",
+  "contact": {
+    "homepage": "https://modrinth.com/mod/donutsmp-old-scoreboard",
+    "sources": "https://github.com/Dream19946/donutsmp-old-scoreboard",
+    "issues": "https://github.com/Dream19946/donutsmp-old-scoreboard/issues"
+  },
+  "icon": "assets/donutoldboard/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.oldboard.OldBoardClient"],
+    "modmenu": ["dev.oldboard.ModMenuIntegration"]
+  },
+  "mixins": ["donutoldboard.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
